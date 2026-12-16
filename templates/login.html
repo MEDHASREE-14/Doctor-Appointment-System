@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CarePoint</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+        <div class="login-info">
+            <h1>CarePoint</h1>
+            <h2>Your Health, Our Priority</h2>
+            <p>Book appointments with experienced doctors and receive quality healthcare with ease.</p>
+            <div class="login-symbol">✚</div>
+        </div>
+
+        <div class="login-form">
+            <h2>Welcome Back!</h2>
+            <p class="subtitle">Login to your account</p>
+
+            <label>Email Address</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+            <label>Select Role</label>
+            <select id="loginRole" required>
+                <option value="">Select your role</option>
+                <option value="Patient">Patient</option>
+                <option value="Doctor">Doctor</option>
+                <option value="Admin">Admin</option>
+                <option value="Receptionist">Receptionist</option>
+            </select>
+
+            <button type="button" onclick="login()">Login</button>
+
+            <div id="loginMessage"></div>
+
+            <p class="login-bottom">Your health deserves the best care.</p>
+        </div>
+    </div>
+
+</body>
+</html>
